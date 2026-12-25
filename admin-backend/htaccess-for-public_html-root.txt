@@ -1,0 +1,21 @@
+# =====================================================================
+#  این فایل را با نام «.htaccess» در ریشهٔ public_html قرار دهید.
+#  (جایی که پوشهٔ public/ لاراول کنارش هست)
+#
+#  کارش: تمام درخواست‌ها را به داخل پوشهٔ public/ لاراول هدایت می‌کند،
+#  بدون اینکه /public در URL دیده شود.
+# =====================================================================
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # اگر درخواست مستقیماً برای فایل/پوشه‌ای داخل public/ باشد، همان را بده
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteCond %{DOCUMENT_ROOT}/public%{REQUEST_URI} -f [OR]
+    RewriteCond %{DOCUMENT_ROOT}/public%{REQUEST_URI} -d
+    RewriteRule ^(.*)$ public/$1 [L]
+
+    # بقیهٔ درخواست‌ها (از جمله /api/...) به فرانت‌کنترلر لاراول در public/
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/index.php [L]
+</IfModule>

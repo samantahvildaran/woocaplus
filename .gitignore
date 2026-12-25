@@ -1,0 +1,14 @@
+node_modules/
+.next/
+dist/
+vendor/
+coverage/
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.log
+*.zip
+uploads/
+storage/*.key
+databaseexprt.txt

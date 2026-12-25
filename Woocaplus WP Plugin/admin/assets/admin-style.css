@@ -1,0 +1,1447 @@
+#woocaplus-crm-root {
+  direction: rtl;
+  font-family: "Vazirmatn", Tahoma, sans-serif !important;
+  background:
+    radial-gradient(circle at top right, rgba(115, 192, 79, 0.08), transparent 24%),
+    linear-gradient(180deg, #f6f8fb 0%, #eef3f8 100%);
+  min-height: calc(100vh - 32px);
+  margin: 0;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+#woocaplus-crm-root *,
+#woocaplus-crm-root *::before,
+#woocaplus-crm-root *::after {
+  box-sizing: border-box;
+}
+
+#wpcontent,
+#wpbody-content {
+  overflow: visible !important;
+}
+
+#woocaplus-crm-root .woocaplus-admin-shell {
+  display: flex;
+  gap: 24px;
+  padding: 24px;
+  height: calc(100vh - 32px);
+  overflow: hidden;
+}
+
+/* Sidebar */
+#woocaplus-crm-root .woocaplus-sidebar-wrap {
+  width: 260px;
+  min-width: 260px;
+  flex: 0 0 260px;
+}
+
+#woocaplus-crm-root .woocaplus-sidebar-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(226, 232, 240, 0.95);
+  border-radius: 26px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+  height: 100%;
+  padding: 18px 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+#woocaplus-crm-root .closeMenu-btn {
+  text-align: left;
+  cursor: pointer;
+  display: none;
+  margin-bottom: 8px;
+}
+
+#woocaplus-crm-root .sidebar__banner {
+  text-align: center;
+  margin-bottom: 24px;
+  padding: 8px 0;
+}
+
+#woocaplus-crm-root .sidebar__banner img {
+  max-width: 155px;
+  height: auto;
+}
+
+#woocaplus-crm-root .sidebar__content {
+  flex: 1;
+  min-height: 0;
+}
+
+#woocaplus-crm-root .sidebar__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#woocaplus-crm-root .sidebar__list-area {
+  margin-bottom: 8px;
+}
+
+#woocaplus-crm-root .sidebar__list-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 14px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: #475569;
+  border: 1px solid transparent;
+  transition: all 0.22s ease;
+}
+
+#woocaplus-crm-root .sidebar__list-item:hover {
+  background: #f8fafc;
+  border-color: #edf2f7;
+  color: #111827;
+  transform: translateX(-2px);
+}
+
+#woocaplus-crm-root .sidebar__list-area.active > .sidebar__list-item {
+  background: linear-gradient(135deg, #73c04f 0%, #5cab39 100%);
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 12px 26px rgba(115, 192, 79, 0.24);
+}
+
+#woocaplus-crm-root .sidebar__list-item-icon {
+  margin-left: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#woocaplus-crm-root .sidebar__list-item-icon img {
+  width: 20px;
+  height: 20px;
+}
+
+#woocaplus-crm-root .sidebar__list-item-text {
+  white-space: nowrap;
+}
+
+#woocaplus-crm-root .sidebar__list-badge {
+  margin-right: auto;
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: #fff;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+#woocaplus-crm-root .sidebar__copyright {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid #eef2f6;
+  text-align: center;
+  font-size: 11px;
+  color: #94a3b8;
+  line-height: 1.9;
+}
+
+#woocaplus-crm-root .sidebar__copyright a {
+  color: #64748b;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+#woocaplus-crm-root .installer-sidebar__version {
+  margin-top: 6px;
+  color: #6b7280;
+}
+
+/* Main card */
+#woocaplus-crm-root .woocaplus-main-wrap {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+}
+
+#woocaplus-crm-root .woocaplus-main-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-radius: 28px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.06);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Tabs */
+#woocaplus-crm-root .woocaplus-tabs-bar {
+  flex: 0 0 auto;
+  display: flex;
+  gap: 10px;
+  padding: 18px 18px 14px;
+  border-bottom: 1px solid #eef2f6;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+#woocaplus-crm-root .woocaplus-tab-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 18px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 800;
+  color: #475569;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  transition: all 0.2s ease;
+}
+
+#woocaplus-crm-root .woocaplus-tab-chip:hover {
+  background: #f1f5f9;
+  color: #111827;
+}
+
+#woocaplus-crm-root .woocaplus-tab-chip.is-active {
+  background: linear-gradient(135deg, #73c04f 0%, #5cab39 100%);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 10px 22px rgba(115, 192, 79, 0.2);
+}
+
+/* Scroll area */
+#woocaplus-crm-root .woocaplus-main-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 18px;
+}
+
+/* Generic blocks */
+#woocaplus-crm-root .license {
+  min-height: 100%;
+}
+
+#woocaplus-crm-root .license--placeholder {
+  min-height: 300px;
+}
+
+#woocaplus-crm-root .rsm__title {
+  margin-bottom: 22px;
+}
+
+#woocaplus-crm-root .rsm__title-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#woocaplus-crm-root .rsm__title-icon {
+  width: 28px;
+  margin-left: 10px;
+}
+
+#woocaplus-crm-root .rsm__title-text {
+  font-size: 22px;
+  font-weight: 900;
+  color: #111827;
+}
+
+#woocaplus-crm-root .rsm__title-description {
+  margin-top: 10px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* Status top */
+#woocaplus-crm-root .token-row {
+  background: linear-gradient(180deg, #ffffff 0%, #f9fbfd 100%);
+  border: 1px solid #e8eef5;
+  border-radius: 18px;
+  padding: 18px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.03);
+}
+
+#woocaplus-crm-root .token-row__inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+#woocaplus-crm-root .token-row__inner--status {
+  justify-content: space-between;
+}
+
+#woocaplus-crm-root .token-row__brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#woocaplus-crm-root .token-logo {
+  width: 34px;
+  height: 34px;
+}
+
+#woocaplus-crm-root .token-row__brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+#woocaplus-crm-root .token-row__brand-text strong {
+  color: #111827;
+  font-size: 14px;
+}
+
+#woocaplus-crm-root .token-row__brand-text span {
+  font-size: 13px;
+}
+
+#woocaplus-crm-root .token-row__status-badge {
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+#woocaplus-crm-root .token-row__status-badge.is-connected {
+  background: rgba(115, 192, 79, 0.12);
+  color: #4f9635;
+  border: 1px solid rgba(115, 192, 79, 0.22);
+}
+
+#woocaplus-crm-root .token-row__status-badge.is-pending {
+  background: rgba(245, 166, 35, 0.1);
+  color: #c27b00;
+  border: 1px solid rgba(245, 166, 35, 0.2);
+}
+
+#woocaplus-crm-root .token-row__hint {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #64748b;
+  line-height: 1.9;
+}
+
+#woocaplus-crm-root .token-row__hint a {
+  color: #4f46e5;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+/* Connection layout */
+#woocaplus-crm-root .license-area__inner {
+  display: flex;
+  gap: 22px;
+  align-items: flex-start;
+}
+
+#woocaplus-crm-root .license-area--right {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+#woocaplus-crm-root .license-area--left {
+  width: 280px;
+  min-width: 280px;
+  background: linear-gradient(180deg, #ffffff 0%, #fbfcfd 100%);
+  border: 1px solid #ecf0f4;
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.04);
+}
+
+/* Steps */
+#woocaplus-crm-root .license-steps {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  margin-bottom: 24px;
+}
+
+#woocaplus-crm-root .license-step {
+  display: flex;
+  align-items: center;
+  flex: 1 1 auto;
+  margin: 0 6px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #ffffff 0%, #fbfcfd 100%);
+  border: 1px solid #ecf0f4;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.035);
+}
+
+#woocaplus-crm-root .license-step:first-child {
+  margin-right: 0;
+}
+
+#woocaplus-crm-root .license-step:last-child {
+  margin-left: 0;
+}
+
+#woocaplus-crm-root .license-step__num {
+  width: 50px;
+  align-self: stretch;
+  background: #f8fafc;
+  border-left: 1px solid #ecf0f4;
+  color: #94a3b8;
+  font-size: 16px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#woocaplus-crm-root .license-step__content {
+  flex: 1;
+  padding: 22px 16px;
+}
+
+#woocaplus-crm-root .license-step__hint {
+  margin-top: 12px;
+  margin-bottom: 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+#woocaplus-crm-root #connection-status-card {
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  padding: 20px 16px;
+}
+
+#woocaplus-crm-root #connection-status-card .license-step__num {
+  display: none;
+}
+
+#woocaplus-crm-root .license-step__icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 18px;
+  background: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#woocaplus-crm-root .license-step__icon.is-connected {
+  width: 72px;
+  height: 72px;
+  border-radius: 22px;
+  background: #dcfce7;
+  color: #16a34a;
+  box-shadow: inset 0 0 0 1px #86efac, 0 8px 18px rgba(22, 163, 74, .14);
+}
+
+#woocaplus-crm-root .license-step__icon.is-connected i {
+  font-size: 34px;
+}
+
+#woocaplus-crm-root .license-step__icon.is-pending i {
+  font-size: 24px;
+  color: #64748b;
+}
+
+#woocaplus-crm-root .license-step__status-text {
+  margin-top: 12px;
+  font-size: 14px;
+  font-weight: 800;
+  color: #111827;
+}
+
+#woocaplus-crm-root .license-steps__arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+}
+
+#woocaplus-crm-root .license-steps__arrow img {
+  width: 24px;
+  opacity: 0.6;
+}
+
+/* Buttons */
+#woocaplus-crm-root .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 10px 24px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 800;
+  transition: all 0.2s ease;
+}
+
+#woocaplus-crm-root .btn:hover {
+  transform: translateY(-1px);
+}
+
+#woocaplus-crm-root .btn--lg {
+  min-height: 50px;
+  padding: 12px 28px;
+  font-size: 15px;
+}
+
+#woocaplus-crm-root .btn--green {
+  color: #fff;
+  background: linear-gradient(135deg, #73c04f 0%, #5cab39 100%);
+  box-shadow: 0 12px 24px rgba(115, 192, 79, 0.24);
+}
+
+#woocaplus-crm-root .btn--danger {
+  color: #fff;
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  box-shadow: 0 12px 24px rgba(239, 68, 68, 0.18);
+}
+
+#woocaplus-crm-root .btn--block {
+  width: 100%;
+}
+
+#woocaplus-crm-root .btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+/* Accordion */
+#woocaplus-crm-root .license__accordion {
+  background: linear-gradient(180deg, #ffffff 0%, #fcfcfd 100%);
+  border: 1px solid #edf1f5;
+  border-radius: 16px;
+  margin-bottom: 10px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.03);
+  overflow: hidden;
+}
+
+#woocaplus-crm-root .license__accordion-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  cursor: pointer;
+}
+
+#woocaplus-crm-root .license__accordion-title-text {
+  font-weight: 800;
+  color: #1f2937;
+}
+
+#woocaplus-crm-root .license__accordion-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#woocaplus-crm-root .license__accordion-ping {
+  font-size: 12px;
+  color: #64748b;
+  min-width: 48px;
+  text-align: left;
+  direction: ltr;
+}
+
+#woocaplus-crm-root .license__accordion-badge {
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  background: #fff;
+}
+
+#woocaplus-crm-root .license__accordion-badge.success {
+  border: 1px solid #86efac;
+  background: #f0fdf4;
+  color: #166534;
+}
+
+#woocaplus-crm-root .license__accordion-badge.fail {
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+#woocaplus-crm-root .license__accordion-badge.untested {
+  border: 1px solid #fde68a;
+  background: #fffbeb;
+  color: #92400e;
+}
+
+#woocaplus-crm-root .license__accordion-badge.running {
+  border: none;
+  background: transparent;
+  padding: 0;
+}
+
+#woocaplus-crm-root .license__accordion-arrow {
+  width: 16px;
+  transition: transform 0.25s ease;
+}
+
+#woocaplus-crm-root .license__accordion-title.open .license__accordion-arrow {
+  transform: rotate(180deg);
+}
+
+#woocaplus-crm-root .license__accordion-content {
+  display: none;
+  padding: 0 16px 14px;
+}
+
+#woocaplus-crm-root .error-log {
+  background: #f8fafc;
+  border: 1px solid #edf2f7;
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 12px;
+  line-height: 1.8;
+  color: #475569;
+}
+
+/* Info box */
+#woocaplus-crm-root .license__information {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+#woocaplus-crm-root .license__information-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #edf2f7;
+}
+
+#woocaplus-crm-root .license__information-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+#woocaplus-crm-root .license__information-label {
+  font-size: 12px;
+  color: #94a3b8;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+#woocaplus-crm-root .license__information-value {
+  font-size: 14px;
+  font-weight: 900;
+  color: #111827;
+  word-break: break-word;
+}
+
+/* Settings */
+#woocaplus-crm-root .settings-card {
+  background: linear-gradient(180deg, #ffffff 0%, #fcfcfd 100%);
+  border: 1px solid #edf1f5;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.035);
+}
+
+#woocaplus-crm-root .settings-card__head {
+  padding: 20px 22px;
+  border-bottom: 1px solid #eef2f6;
+}
+
+#woocaplus-crm-root .settings-card__head h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  font-weight: 900;
+  color: #111827;
+}
+
+#woocaplus-crm-root .settings-card__head p {
+  margin: 0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+#woocaplus-crm-root .settings-card__body {
+  padding: 22px;
+}
+
+#woocaplus-crm-root .setting-toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 0;
+  border-bottom: 1px dashed #e7edf3;
+}
+
+#woocaplus-crm-root .setting-toggle:last-of-type {
+  border-bottom: none;
+}
+
+#woocaplus-crm-root .setting-toggle__content strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 5px;
+}
+
+#woocaplus-crm-root .setting-toggle__content span {
+  display: block;
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.9;
+}
+
+#woocaplus-crm-root .setting-toggle__action {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+#woocaplus-crm-root .setting-toggle__action input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+#woocaplus-crm-root .setting-toggle__switch {
+  width: 56px;
+  height: 32px;
+  border-radius: 999px;
+  background: #d5dde6;
+  display: inline-block;
+  position: relative;
+  transition: all 0.22s ease;
+}
+
+#woocaplus-crm-root .setting-toggle__switch::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #fff;
+  transition: all 0.22s ease;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.14);
+}
+
+#woocaplus-crm-root .setting-toggle__action input:checked + .setting-toggle__switch {
+  background: linear-gradient(135deg, #73c04f 0%, #5cab39 100%);
+}
+
+#woocaplus-crm-root .setting-toggle__action input:checked + .setting-toggle__switch::after {
+  transform: translateX(-24px);
+}
+
+#woocaplus-crm-root .settings-actions {
+  margin-top: 22px;
+}
+
+#woocaplus-crm-root .settings-note-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: linear-gradient(135deg, #f8fbf7 0%, #f4f8ff 100%);
+  border: 1px solid #e5edf5;
+  border-radius: 20px;
+  padding: 20px;
+  margin-top: 18px;
+}
+
+#woocaplus-crm-root .settings-note-card__icon {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #73c04f 0%, #5cab39 100%);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 18px;
+}
+
+#woocaplus-crm-root .settings-note-card__content strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 15px;
+  color: #111827;
+}
+
+#woocaplus-crm-root .settings-note-card__content p {
+  margin: 0 0 12px;
+  color: #64748b;
+  line-height: 1.9;
+  font-size: 13px;
+}
+
+#woocaplus-crm-root .settings-note-card__link {
+  color: #4f46e5;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+/* utility */
+#woocaplus-crm-root .color-green {
+  color: #4f9635 !important;
+}
+
+#woocaplus-crm-root .color-orange {
+  color: #c27b00 !important;
+}
+
+#woocaplus-crm-root .color-red {
+  color: #d0021b !important;
+}
+
+/* mobile */
+@media (max-width: 1180px) {
+  #woocaplus-crm-root .license-area__inner {
+    flex-direction: column;
+  }
+
+  #woocaplus-crm-root .license-area--left {
+    width: 100%;
+    min-width: 100%;
+  }
+}
+
+@media (max-width: 960px) {
+  #woocaplus-crm-root .woocaplus-admin-shell {
+    flex-direction: column;
+    height: auto;
+    overflow: visible;
+  }
+
+  #woocaplus-crm-root .woocaplus-sidebar-wrap {
+    width: 100%;
+    min-width: 100%;
+  }
+
+  #woocaplus-crm-root .woocaplus-main-card {
+    height: auto;
+  }
+
+  #woocaplus-crm-root .woocaplus-main-scroll {
+    overflow: visible;
+  }
+
+  #woocaplus-crm-root .license-steps {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  #woocaplus-crm-root .license-step {
+    margin: 0;
+  }
+
+  #woocaplus-crm-root .license-steps__arrow {
+    transform: rotate(90deg);
+    padding: 4px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  #woocaplus-crm-root .woocaplus-admin-shell {
+    padding: 14px;
+  }
+
+  #woocaplus-crm-root .woocaplus-tabs-bar {
+    flex-wrap: wrap;
+  }
+
+  #woocaplus-crm-root .license {
+    padding: 0;
+  }
+
+  #woocaplus-crm-root .token-row,
+  #woocaplus-crm-root .settings-card,
+  #woocaplus-crm-root .settings-note-card,
+  #woocaplus-crm-root .license-area--left,
+  #woocaplus-crm-root .license-steps,
+  #woocaplus-crm-root .license__accordion-area,
+  #woocaplus-crm-root .rsm__title {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  #woocaplus-crm-root .setting-toggle,
+  #woocaplus-crm-root .settings-note-card,
+  #woocaplus-crm-root .token-row__inner--status {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+/* ═══════════════════════════════════════════════════════════════ */
+/* 🆕 استایل‌های کمپین‌ها                                        */
+/* ═══════════════════════════════════════════════════════════════ */
+
+/* هدر سینک */
+#woocaplus-crm-root .campaigns-sync-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(180deg, #ffffff 0%, #f9fbfd 100%);
+    border: 1px solid #e8eef5;
+    border-radius: 16px;
+    padding: 14px 18px;
+    margin-bottom: 20px;
+}
+
+#woocaplus-crm-root .campaigns-sync-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#woocaplus-crm-root .campaigns-sync-label {
+    font-size: 13px;
+    color: #64748b;
+}
+
+#woocaplus-crm-root .campaigns-sync-value {
+    font-size: 13px;
+    font-weight: 700;
+    color: #111827;
+}
+
+#woocaplus-crm-root .campaigns-sync-error {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    color: #b91c1c;
+    font-size: 13px;
+}
+
+#woocaplus-crm-root .btn--sm {
+    min-height: 36px;
+    padding: 8px 16px;
+    font-size: 12px;
+}
+
+#woocaplus-crm-root .btn--outline {
+    background: transparent;
+    border: 1px solid #e5e7eb;
+    color: #475569;
+    box-shadow: none;
+}
+
+#woocaplus-crm-root .btn--outline:hover {
+    background: #f8fafc;
+    border-color: #73c04f;
+    color: #5cab39;
+}
+
+/* کارت‌های آمار */
+#woocaplus-crm-root .campaigns-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+#woocaplus-crm-root .campaigns-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: linear-gradient(180deg, #ffffff 0%, #fcfcfd 100%);
+    border: 1px solid #edf1f5;
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03);
+}
+
+#woocaplus-crm-root .campaigns-stat-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+#woocaplus-crm-root .campaigns-stat-content {
+    display: flex;
+    flex-direction: column;
+}
+
+#woocaplus-crm-root .campaigns-stat-value {
+    font-size: 20px;
+    font-weight: 900;
+    color: #111827;
+    line-height: 1.2;
+}
+
+#woocaplus-crm-root .campaigns-stat-label {
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 2px;
+}
+
+/* عنوان بخش */
+#woocaplus-crm-root .campaigns-section-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 800;
+    color: #111827;
+    margin: 24px 0 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eef2f6;
+}
+
+#woocaplus-crm-root .campaigns-section-title i {
+    color: #73c04f;
+}
+
+/* لیست کمپین‌ها */
+#woocaplus-crm-root .campaigns-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#woocaplus-crm-root .campaign-card {
+    background: linear-gradient(180deg, #ffffff 0%, #fcfcfd 100%);
+    border: 1px solid #edf1f5;
+    border-radius: 16px;
+    padding: 16px;
+    transition: all 0.2s ease;
+}
+
+#woocaplus-crm-root .campaign-card:hover {
+    border-color: #73c04f;
+    box-shadow: 0 8px 24px rgba(115, 192, 79, 0.1);
+}
+
+#woocaplus-crm-root .campaign-card-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 12px;
+}
+
+#woocaplus-crm-root .campaign-card-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+#woocaplus-crm-root .campaign-card-info {
+    flex: 1;
+    min-width: 0;
+}
+
+#woocaplus-crm-root .campaign-card-title {
+    font-size: 15px;
+    font-weight: 800;
+    color: #111827;
+    margin: 0 0 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+#woocaplus-crm-root .campaign-card-kind {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+#woocaplus-crm-root .campaign-card-action {
+    flex-shrink: 0;
+}
+
+#woocaplus-crm-root .campaign-card-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    padding: 12px;
+    background: #f8fafc;
+    border-radius: 12px;
+}
+
+#woocaplus-crm-root .campaign-stat {
+    text-align: center;
+}
+
+#woocaplus-crm-root .campaign-stat-value {
+    display: block;
+    font-size: 16px;
+    font-weight: 800;
+    color: #111827;
+}
+
+#woocaplus-crm-root .campaign-stat-label {
+    display: block;
+    font-size: 11px;
+    color: #64748b;
+    margin-top: 2px;
+}
+
+#woocaplus-crm-root .campaign-card-footer {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed #e7edf3;
+    font-size: 12px;
+    color: #64748b;
+}
+
+#woocaplus-crm-root .campaign-card-footer i {
+    margin-left: 4px;
+}
+
+/* حالت خالی */
+#woocaplus-crm-root .campaigns-empty {
+    text-align: center;
+    padding: 40px 20px;
+    color: #64748b;
+}
+
+#woocaplus-crm-root .campaigns-empty i {
+    font-size: 36px;
+    color: #cbd5e1;
+    margin-bottom: 12px;
+}
+
+#woocaplus-crm-root .campaigns-empty p {
+    font-size: 15px;
+    font-weight: 700;
+    color: #475569;
+    margin: 0 0 4px;
+}
+
+#woocaplus-crm-root .campaigns-empty span {
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+/* لودینگ */
+#woocaplus-crm-root .campaigns-loading {
+    text-align: center;
+    padding: 30px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+#woocaplus-crm-root .campaigns-loading i {
+    margin-left: 8px;
+    color: #73c04f;
+}
+
+/* آخرین پاداش‌ها */
+#woocaplus-crm-root .campaigns-recent-container {
+    margin-top: 24px;
+}
+
+#woocaplus-crm-root .grants-table-wrap {
+    overflow-x: auto;
+    border: 1px solid #edf1f5;
+    border-radius: 12px;
+}
+
+#woocaplus-crm-root .grants-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+#woocaplus-crm-root .grants-table thead {
+    background: #f8fafc;
+}
+
+#woocaplus-crm-root .grants-table th {
+    padding: 12px 14px;
+    text-align: right;
+    font-weight: 700;
+    color: #475569;
+    border-bottom: 1px solid #edf1f5;
+    white-space: nowrap;
+}
+
+#woocaplus-crm-root .grants-table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #334155;
+}
+
+#woocaplus-crm-root .grants-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+#woocaplus-crm-root .grants-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+#woocaplus-crm-root .grant-kind-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+#woocaplus-crm-root .grant-customer {
+    display: flex;
+    flex-direction: column;
+}
+
+#woocaplus-crm-root .grant-customer-name {
+    font-weight: 600;
+    color: #111827;
+}
+
+#woocaplus-crm-root .grant-customer-phone {
+    font-size: 11px;
+    color: #64748b;
+    direction: ltr;
+    text-align: right;
+}
+
+#woocaplus-crm-root .grant-value {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: 600;
+}
+
+#woocaplus-crm-root .grant-value i {
+    font-size: 11px;
+}
+
+#woocaplus-crm-root .grant-value-points {
+    color: #f59e0b;
+}
+
+#woocaplus-crm-root .grant-value-amount {
+    color: #73c04f;
+}
+
+#woocaplus-crm-root .grant-value-coupon {
+    color: #8b5cf6;
+}
+
+#woocaplus-crm-root .grants-table code {
+    background: #f1f5f9;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    color: #7c3aed;
+    direction: ltr;
+    display: inline-block;
+}
+
+/* مودال */
+#woocaplus-crm-root .campaigns-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#woocaplus-crm-root .campaigns-modal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(15, 23, 42, 0.5);
+}
+
+#woocaplus-crm-root .campaigns-modal-content {
+    position: relative;
+    background: #fff;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 900px;
+    max-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 25px 60px rgba(15, 23, 42, 0.2);
+}
+
+#woocaplus-crm-root .campaigns-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 22px;
+    border-bottom: 1px solid #edf1f5;
+}
+
+#woocaplus-crm-root .campaigns-modal-header h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 800;
+    color: #111827;
+}
+
+#woocaplus-crm-root .campaigns-modal-close {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: none;
+    background: #f1f5f9;
+    color: #475569;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+#woocaplus-crm-root .campaigns-modal-close:hover {
+    background: #ef4444;
+    color: #fff;
+}
+
+#woocaplus-crm-root .campaigns-modal-body {
+    padding: 18px 22px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+#woocaplus-crm-root .modal-grants-summary {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+    padding: 12px 16px;
+    background: #f8fafc;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+#woocaplus-crm-root .modal-grants-summary i {
+    color: #73c04f;
+    margin-left: 4px;
+}
+
+#woocaplus-crm-root .modal-grants-summary strong {
+    color: #111827;
+}
+
+/* ریسپانسیو */
+@media (max-width: 1180px) {
+    #woocaplus-crm-root .campaigns-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    #woocaplus-crm-root .campaigns-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #woocaplus-crm-root .campaign-card-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #woocaplus-crm-root .campaigns-sync-header {
+        flex-direction: column;
+        gap: 12px;
+        align-items: stretch;
+    }
+
+    #woocaplus-crm-root .campaigns-modal-content {
+        width: 95%;
+        max-height: 90vh;
+    }
+}
+
+#woocaplus-crm-root .woocaplus-connection-tests { display: grid; gap: 10px; margin-top: 18px; }
+#woocaplus-crm-root .woocaplus-test-item { overflow: hidden; border: 1px solid #e2e8f0; border-radius: 12px; background: #fff; color: #475569; transition: border-color .2s, background .2s, color .2s; }
+#woocaplus-crm-root .woocaplus-test-row { width: 100%; display: grid; grid-template-columns: 24px 1fr auto 24px; align-items: center; gap: 10px; padding: 12px 14px; border: 0; background: transparent; color: inherit; text-align: right; font: inherit; cursor: pointer; }
+#woocaplus-crm-root .woocaplus-test-row strong { font-size: 12px; }
+#woocaplus-crm-root .woocaplus-test-row:focus-visible { outline: 3px solid rgba(59, 130, 246, .25); outline-offset: -3px; }
+#woocaplus-crm-root .woocaplus-test-chevron { transition: transform .2s ease; }
+#woocaplus-crm-root .woocaplus-test-row[aria-expanded="true"] .woocaplus-test-chevron { transform: rotate(180deg); }
+#woocaplus-crm-root .woocaplus-test-spinner { display: inline-block; width: 14px; height: 14px; box-sizing: border-box; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; font-size: 0; transform-origin: 50% 50%; animation: woocaplus-test-spinner-rotate 0.8s linear infinite; }
+@keyframes woocaplus-test-spinner-rotate { from { transform: rotateZ(0deg); } to { transform: rotateZ(360deg); } }
+#woocaplus-crm-root .woocaplus-test-details { padding: 4px 48px 16px 14px; border: 0; background: transparent; text-align: right; }
+#woocaplus-crm-root .woocaplus-test-details p { margin: 0; color: inherit; font-size: 13px; line-height: 1.8; }
+#woocaplus-crm-root .woocaplus-test-item.is-loading { border-color: #f59e0b; background: #fffbeb; color: #b45309; }
+#woocaplus-crm-root .woocaplus-test-item.is-success { border-color: #22c55e; background: #f0fdf4; color: #15803d; }
+#woocaplus-crm-root .woocaplus-test-item.is-error { border-color: #ef4444; background: #fef2f2; color: #dc2626; font-weight: 800; }
+
+/* Campaign dashboard layout: concise cards that remain usable in the WP admin width. */
+#woocaplus-crm-root .campaigns-sync-header {
+    padding: 18px 20px;
+    border-right: 4px solid #73c04f;
+}
+
+#woocaplus-crm-root .campaigns-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+#woocaplus-crm-root .campaign-card {
+    position: relative;
+    overflow: hidden;
+    padding: 18px;
+}
+
+#woocaplus-crm-root .campaign-card::before {
+    content: '';
+    position: absolute;
+    inset: 0 0 auto;
+    height: 3px;
+    background: linear-gradient(90deg, #73c04f, #3b82f6);
+}
+
+#woocaplus-crm-root .campaign-card-header {
+    margin-bottom: 16px;
+}
+
+#woocaplus-crm-root .campaign-card-stats {
+    gap: 0;
+    padding: 10px 4px;
+}
+
+#woocaplus-crm-root .campaign-stat {
+    padding: 5px 8px;
+    border-left: 1px solid #e5edf4;
+}
+
+#woocaplus-crm-root .campaign-stat:last-child {
+    border-left: 0;
+}
+
+@media (max-width: 1180px) {
+    #woocaplus-crm-root .campaigns-list {
+        grid-template-columns: 1fr;
+    }
+}

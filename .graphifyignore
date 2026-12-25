@@ -1,0 +1,76 @@
+# =========================================================================
+# GRAPHIFY GLOBAL IGNORE FILE (WordPress, Laravel, React, Next, Vite, HTML)
+# =========================================================================
+
+# --- 1. پوشه‌ها و فایل‌های سنگین سیستم و فریمورک‌ها ---
+node_modules/
+.next/
+.vite/
+vendor/
+.git/
+.svn/
+.idea/
+.vscode/
+dist/
+build/
+out/
+storage/
+bootstrap/cache/
+
+# --- 2. تمام فرمت‌های عکس و تصاویر (حذف کامل مدیا) ---
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.svg
+*.webp
+*.ico
+*.bmp
+*.tiff
+*.psd
+*.ai
+
+# --- 3. فونت‌ها و فایل‌های استاتیک گرافیکی ---
+*.woff
+*.woff2
+*.ttf
+*.eot
+*.otf
+
+# --- 4. داکیومنت‌ها، گزارش‌ها و فایل‌های آفیس (که خطای API ایجاد می‌کنند) ---
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.md
+*.txt
+*.csv
+*.log
+
+# --- 5. فایل‌های ویدیویی و صوتی ---
+*.mp4
+*.webm
+*.avi
+*.mov
+*.mp3
+*.wav
+
+# --- 6. فایل‌های فشرده و پکیج‌ها ---
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.package-lock.json
+*.yarn.lock
+*.pnpm-lock.yaml
+
+# --- 7. فایل‌های خاص وردپرس و لاراول که کد برنامه نیستند ---
+wp-config-sample.php
+readme.html
+license.txt
+.env
+.env.example

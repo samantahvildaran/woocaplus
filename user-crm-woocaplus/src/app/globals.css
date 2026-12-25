@@ -1,0 +1,457 @@
+@import "tailwindcss";
+
+/* @theme inline {
+  --color-brand-700: var(--p-brand-700);
+  --color-brand-800: var(--p-brand-800);
+  --color-brand-900: var(--p-brand-900);
+  --color-gold-500: var(--p-gold-500);
+  --color-gold-600: var(--p-gold-600);
+  --color-accent-500: var(--p-accent-500);
+  --color-on-gold: var(--p-on-gold);
+  --color-tooltip-bg: var(--p-tooltip-bg);
+  --color-overlay-bg: var(--p-overlay-bg);
+  --color-success: var(--p-success);
+  --color-info: var(--p-info);
+  --color-warn: var(--p-warn);
+  --color-danger: var(--p-danger);
+  --color-bg-page: var(--token-bg-page);
+  --color-bg-panel: var(--token-bg-panel);
+  --color-bg-panel-hard: var(--token-bg-panel-hard);
+  --color-bg-panel-alt: var(--token-bg-panel-alt);
+  --color-bg-header-alt: var(--token-bg-header-alt);
+
+  --color-text-primary: var(--token-text-primary);
+  --color-text-secondary: var(--token-text-secondary);
+  --color-text-muted: var(--token-text-muted);
+  --color-text-subtle: var(--token-text-subtle);
+  --color-text-inverse: var(--token-text-inverse);
+
+  --color-border-base: var(--token-border-base);
+  --color-border-panel: var(--token-border-panel);
+  --color-border-row: var(--token-border-row);
+
+  --color-brand: var(--token-brand);
+  --color-gold: var(--token-gold);
+  --color-accent: var(--token-accent);
+
+  --color-bg-brand-soft: var(--token-bg-brand-soft);
+  --color-bg-gold-soft: var(--token-bg-gold-soft);
+  --shadow-brand: var(--token-shadow-brand);
+  --shadow-gold: var(--token-shadow-gold);
+  --shadow-danger: var(--token-shadow-danger);
+} */
+
+/* ================================
+   FALLBACK برای مرورگرهای قدیمی
+   ================================ */
+
+:root {
+  /* ✅ رنگ‌های خام - Fallback اول */
+  --p-brand-700-fallback: #2c6247;
+  --p-brand-800-fallback: #24543e;
+  --p-brand-900-fallback: #1b4030;
+  --p-gold-500-fallback: #e3d46f;
+  --p-gold-600-fallback: #d4c45e;
+  --p-accent-500-fallback: #fdb913;
+  --p-on-gold-fallback: #1b4030;
+  --p-tooltip-bg-fallback: #111827;
+  --p-overlay-bg-fallback: rgba(0, 0, 0, 0.6);
+
+  /* Status colors */
+  --p-success-fallback: #10b981;
+  --p-info-fallback: #3b82f6;
+  --p-warn-fallback: #f59e0b;
+  --p-danger-fallback: #ef4444;
+
+  /* ✅ رنگ‌های Semantic - Light Theme (پیش‌فرض) */
+  --token-bg-page-fallback: #fdfdfd;
+  --token-bg-panel-fallback: rgba(255, 255, 255, 0.98);
+  --token-bg-panel-hard-fallback: rgba(255, 255, 255, 0.95);
+  --token-bg-panel-alt-fallback: #ffffff;
+  --token-bg-header-alt-fallback: #f9fafb;
+
+  --token-text-primary-fallback: #111827;
+  --token-text-secondary-fallback: #4b5563;
+  --token-text-muted-fallback: #6b7280;
+  --token-text-subtle-fallback: #9ca3af;
+  --token-text-inverse-fallback: #ffffff;
+
+  --token-border-base-fallback: #e5e7eb;
+  --token-border-panel-fallback: #f3f4f6;
+  --token-border-row-fallback: #f3f4f6;
+
+  --token-brand-fallback: #24543e;
+  --token-gold-fallback: #e3d46f;
+  --token-accent-fallback: #fdb913;
+
+  --token-bg-brand-soft-fallback: rgba(36, 84, 62, 0.1);
+  --token-bg-gold-soft-fallback: rgba(227, 212, 111, 0.12);
+
+  --token-shadow-brand-fallback: 0 12px 30px -18px rgba(36, 84, 62, 0.35);
+  --token-shadow-gold-fallback: 0 12px 30px -18px rgba(227, 212, 111, 0.35);
+  --token-shadow-danger-fallback: 0 12px 30px -18px rgba(239, 68, 68, 0.35);
+}
+
+/* ✅ Dark Theme Fallbacks */
+:root.dark,
+[data-theme="dark"] {
+  --token-bg-page-fallback: #0f1412;
+  --token-bg-panel-fallback: rgba(24, 36, 31, 0.98);
+  --token-bg-panel-hard-fallback: rgba(24, 36, 31, 0.95);
+  --token-bg-panel-alt-fallback: #0f1412;
+  --token-bg-header-alt-fallback: #18241f;
+
+  --token-text-primary-fallback: #ffffff;
+  --token-text-secondary-fallback: #d1d5db;
+  --token-text-muted-fallback: #6b7280;
+  --token-text-subtle-fallback: #9ca3af;
+  --token-text-inverse-fallback: #ffffff;
+
+  --token-border-base-fallback: rgba(36, 84, 62, 0.3);
+  --token-border-panel-fallback: rgba(36, 84, 62, 0.3);
+  --token-border-row-fallback: rgba(36, 84, 62, 0.2);
+
+  --token-brand-fallback: #e3d46f;
+  --token-gold-fallback: #e3d46f;
+  --token-accent-fallback: #fdb913;
+
+  --token-bg-brand-soft-fallback: rgba(36, 84, 62, 0.12);
+  --token-bg-gold-soft-fallback: rgba(227, 212, 111, 0.12);
+
+  --token-shadow-brand-fallback: 0 12px 30px -18px rgba(36, 84, 62, 0.3);
+  --token-shadow-gold-fallback: 0 12px 30px -18px rgba(227, 212, 111, 0.22);
+  --token-shadow-danger-fallback: 0 12px 30px -18px rgba(239, 68, 68, 0.25);
+}
+
+@theme inline {
+  /* ✅ با Fallback */
+  --color-brand-700: var(--p-brand-700, var(--p-brand-700-fallback, #2c6247));
+  --color-brand-800: var(--p-brand-800, var(--p-brand-800-fallback, #24543e));
+  --color-brand-900: var(--p-brand-900, var(--p-brand-900-fallback, #1b4030));
+  --color-gold-500: var(--p-gold-500, var(--p-gold-500-fallback, #e3d46f));
+  --color-gold-600: var(--p-gold-600, var(--p-gold-600-fallback, #d4c45e));
+  --color-accent-500: var(--p-accent-500, var(--p-accent-500-fallback, #fdb913));
+  --color-on-gold: var(--p-on-gold, var(--p-on-gold-fallback, #1b4030));
+  --color-tooltip-bg: var(--p-tooltip-bg, var(--p-tooltip-bg-fallback, #111827));
+  --color-overlay-bg: var(--p-overlay-bg, var(--p-overlay-bg-fallback, rgba(0, 0, 0, 0.6)));
+
+  /* Status colors */
+  --color-success: var(--p-success, var(--p-success-fallback, #10b981));
+  --color-info: var(--p-info, var(--p-info-fallback, #3b82f6));
+  --color-warn: var(--p-warn, var(--p-warn-fallback, #f59e0b));
+  --color-danger: var(--p-danger, var(--p-danger-fallback, #ef4444));
+
+  /* Semantic colors */
+  --color-bg-page: var(--token-bg-page, var(--token-bg-page-fallback, #fdfdfd));
+  --color-bg-panel: var(--token-bg-panel, var(--token-bg-panel-fallback, rgba(255, 255, 255, 0.98)));
+  --color-bg-panel-hard: var(--token-bg-panel-hard, var(--token-bg-panel-hard-fallback, rgba(255, 255, 255, 0.95)));
+  --color-bg-panel-alt: var(--token-bg-panel-alt, var(--token-bg-panel-alt-fallback, #ffffff));
+  --color-bg-header-alt: var(--token-bg-header-alt, var(--token-bg-header-alt-fallback, #f9fafb));
+
+  --color-text-primary: var(--token-text-primary, var(--token-text-primary-fallback, #111827));
+  --color-text-secondary: var(--token-text-secondary, var(--token-text-secondary-fallback, #4b5563));
+  --color-text-muted: var(--token-text-muted, var(--token-text-muted-fallback, #6b7280));
+  --color-text-subtle: var(--token-text-subtle, var(--token-text-subtle-fallback, #9ca3af));
+  --color-text-inverse: var(--token-text-inverse, var(--token-text-inverse-fallback, #ffffff));
+
+  --color-border-base: var(--token-border-base, var(--token-border-base-fallback, #e5e7eb));
+  --color-border-panel: var(--token-border-panel, var(--token-border-panel-fallback, #f3f4f6));
+  --color-border-row: var(--token-border-row, var(--token-border-row-fallback, #f3f4f6));
+
+  --color-brand: var(--token-brand, var(--token-brand-fallback, #24543e));
+  --color-gold: var(--token-gold, var(--token-gold-fallback, #e3d46f));
+  --color-accent: var(--token-accent, var(--token-accent-fallback, #fdb913));
+
+  --color-bg-brand-soft: var(--token-bg-brand-soft, var(--token-bg-brand-soft-fallback, rgba(36, 84, 62, 0.1)));
+  --color-bg-gold-soft: var(--token-bg-gold-soft, var(--token-bg-gold-soft-fallback, rgba(227, 212, 111, 0.12)));
+
+  /* Shadows */
+  --shadow-brand: var(--token-shadow-brand, var(--token-shadow-brand-fallback, 0 12px 30px -18px rgba(36, 84, 62, 0.35)));
+  --shadow-gold: var(--token-shadow-gold, var(--token-shadow-gold-fallback, 0 12px 30px -18px rgba(227, 212, 111, 0.35)));
+  --shadow-danger: var(--token-shadow-danger, var(--token-shadow-danger-fallback, 0 12px 30px -18px rgba(239, 68, 68, 0.35)));
+}
+
+/* ================================
+   LEGACY BROWSER SUPPORT
+   ================================ */
+
+/* اگر CSS Variables اصلاً کار نکرد، از این استایل‌ها استفاده میشه */
+@supports not (color: var(--test)) {
+  /* Background colors */
+  .bg-bg-page {
+    background-color: #fdfdfd !important;
+  }
+
+  .bg-bg-panel {
+    background-color: rgba(255, 255, 255, 0.98) !important;
+  }
+
+  .bg-bg-panel-alt {
+    background-color: #ffffff !important;
+  }
+
+  .bg-bg-header-alt {
+    background-color: #f9fafb !important;
+  }
+
+  /* Text colors */
+  .text-text-primary {
+    color: #111827 !important;
+  }
+
+  .text-text-secondary {
+    color: #4b5563 !important;
+  }
+
+  .text-text-muted {
+    color: #6b7280 !important;
+  }
+
+  /* Brand colors */
+  .bg-brand {
+    background-color: #24543e !important;
+  }
+
+  .text-brand {
+    color: #24543e !important;
+  }
+
+  .border-brand {
+    border-color: #24543e !important;
+  }
+
+  /* Gold colors */
+  .bg-gold {
+    background-color: #e3d46f !important;
+  }
+
+  .text-gold {
+    color: #e3d46f !important;
+  }
+
+  /* Status colors */
+  .bg-success {
+    background-color: #10b981 !important;
+  }
+
+  .text-success {
+    color: #10b981 !important;
+  }
+
+  .bg-info {
+    background-color: #3b82f6 !important;
+  }
+
+  .text-info {
+    color: #3b82f6 !important;
+  }
+
+  .bg-warn {
+    background-color: #f59e0b !important;
+  }
+
+  .text-warn {
+    color: #f59e0b !important;
+  }
+
+  .bg-danger {
+    background-color: #ef4444 !important;
+  }
+
+  .text-danger {
+    color: #ef4444 !important;
+  }
+
+  /* Border colors */
+  .border-border-base {
+    border-color: #e5e7eb !important;
+  }
+
+  .border-border-panel {
+    border-color: #f3f4f6 !important;
+  }
+
+  /* Dark theme overrides */
+  .dark .bg-bg-page,
+  [data-theme="dark"] .bg-bg-page {
+    background-color: #0f1412 !important;
+  }
+
+  .dark .bg-bg-panel,
+  [data-theme="dark"] .bg-bg-panel {
+    background-color: rgba(24, 36, 31, 0.98) !important;
+  }
+
+  .dark .text-text-primary,
+  [data-theme="dark"] .text-text-primary {
+    color: #ffffff !important;
+  }
+
+  .dark .text-brand,
+  [data-theme="dark"] .text-brand {
+    color: #e3d46f !important;
+  }
+
+  .dark .bg-brand,
+  [data-theme="dark"] .bg-brand {
+    background-color: #e3d46f !important;
+  }
+}
+
+
+@font-face {
+  font-family: "IRANYekanXFaNum";
+  src: url("/font/IRANYekanXFaNum-Thin-B3kNNEqL.woff2") format("woff2");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IRANYekanXFaNum";
+  src: url("/font/IRANYekanXFaNum-UltraLight-T64OGaPz.woff2") format("woff2");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IRANYekanXFaNum";
+  src: url("/font/IRANYekanXFaNum-Light-C1K6kEyq.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IRANYekanXFaNum";
+  src: url("/font/IRANYekanXFaNum-Regular-NJOSFezJ.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IRANYekanXFaNum";
+  src: url("/font/IRANYekanXFaNum-Medium-DtIGUAVZ.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IRANYekanXFaNum";
+  src: url("/font/IRANYekanXFaNum-DemiBold-DOu07JpD.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IRANYekanXFaNum";
+  src: url("/font/IRANYekanXFaNum-Bold-DnKohisb.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IRANYekanXFaNum";
+  src: url("/font/IRANYekanXFaNum-Heavy-C9uu13u5.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IRANYekanXFaNum";
+  src: url("/font/IRANYekanXFaNum-ExtraBlack-ChhGgIQc.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IranYekan";
+  src: url("/font/Yekan.ttf") format("ttf");
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IranYekan";
+  src: url("/font/Yekan.woff") format("woff");
+  font-style: normal;
+  font-display: swap;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  scrollbar-width: thin;
+  scrollbar-color: #9ca3af transparent;
+}
+@theme {
+  --font-sans:
+    "IRANYekanXFaNum", "IranYekan", system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@keyframes slide-down {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slide-down 0.28s ease-out;
+}
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #9ca3af;
+  border-radius: 999px;
+}
+
+svg.animate-spin {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.inverted {
+  clip-path: path(
+    "M0,0H500A50,50 0,0,1 550,50V600A50,50 0,0,1 500,650H500A50,50 0,0,0 450,700V700A50,50 0,0,1 400,750H50A50,50 0,0,1 0,700V150A50,50 0,0,1 50,100H50A50,50 0,0,0 100,50V50A50,50 0,0,1 150,0"
+  );
+  width: 550px;
+  height: 750px;
+  background-color: #000000;
+  aspect-ratio: 11 / 15;
+}
+@media (max-width: 1400px) {
+  .inverted {
+    clip-path: path(
+      "M0,0H400A50,50 0,0,1 450,50V400A50,50 0,0,1 400,450H400A50,50 0,0,0 350,500V500A50,50 0,0,1 300,550H50A50,50 0,0,1 0,500V150A50,50 0,0,1 50,100H50A50,50 0,0,0 100,50V50A50,50 0,0,1 150,0"
+    );
+    width: 450px;
+    height: 550px;
+    background-color: #000000;
+    aspect-ratio: 9 / 11;
+  }
+}

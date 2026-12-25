@@ -1,0 +1,23 @@
+HTTP/1.1 302 Found
+Host: localhost:8000
+Connection: close
+X-Powered-By: PHP/8.5.1
+Cache-Control: no-cache, private
+Date: Wed, 13 May 2026 08:02:34 GMT
+Location: http://localhost:8000
+Content-Type: text/html; charset=utf-8
+Access-Control-Allow-Origin: http://localhost:3000
+Access-Control-Allow-Credentials: true
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="refresh" content="0;url='http://localhost:8000'" />
+
+        <title>Redirecting to http://localhost:8000</title>
+    </head>
+    <body>
+        Redirecting to <a href="http://localhost:8000">http://localhost:8000</a>.
+    </body>
+</html>
